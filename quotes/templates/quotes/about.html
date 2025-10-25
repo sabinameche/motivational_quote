@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{%load static%}
+{%block title%}About Page{%endblock%}
+
+{%block body%}
+<h1>About This Mini Project</h1>
+<p>The Daily Motivation Portal is a Django-based web application designed to provide users with daily inspiration through motivational quotes and dynamic background images. Each page refresh generates a new combination of content, creating a fresh and uplifting experience every time.
+<p>
+This project was developed as part of my ongoing learning journey in web development using Django. It focuses on implementing key features and concepts such as:
+</p>
+<ul>    
+<li>Django templates for structuring dynamic web pages</li>
+
+<li>Static files management for handling images</li>
+
+<li>Context processors to globally pass dynamic data (like the current date and random quotes) to all templates</li>
+
+<li>URL routing and views for modular page organization</li>
+</ul>
+<p>Through this project, I gained practical experience in building interactive and visually engaging web applications.</p>
+
+<p>Future Enhancements:</p>
+<ul>
+
+<li>Integration of a database for storing and managing motivational quotes</li>
+
+<li>Implementation of a user submission form for custom quote entries</li>
+
+<li>Addition of personalized greetings based on time of day or user input</li>
+</ul>
+<p>The goal of this project is to combine motivation with technology — creating a simple yet meaningful daily digital experience</p>
+
+{%endblock%}
+
+{%block css%}
+<img src="{% static "quotes/about_image/me.jpg" %}",
+width=200 ,height=200 alt="image"/>
+{%endblock%}
+
+{%block time_of_the_day%}
+<p>{{time_right_now}}</p>
+{%endblock%}
+

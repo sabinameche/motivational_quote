@@ -1,0 +1,15 @@
+
+{%extends 'base.html'%}
+{%load static%}
+{%block title%}Home Page{%endblock%}
+{%block body%}
+<img src="{%static image_path%}" width=500 height=200, alt="Random Image was supposed to be displayed here"/>
+{%endblock%}
+{%block quote_of_the_day%}
+
+<h1>{{today_quote}}</h1>
+{%endblock%}
+
+{%block time_of_the_day%}
+<p>{{time_right_now}}</p>
+{%endblock%}
