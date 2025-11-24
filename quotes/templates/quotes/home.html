@@ -1,15 +1,33 @@
 
 {%extends 'base.html'%}
 {%load static%}
+
 {%block title%}Home Page{%endblock%}
-{%block body%}
-<img src="{%static image_path%}" width=500 height=200, alt="Random Image was supposed to be displayed here"/>
+
+{%block css%}
+<link rel="stylesheet" href="{%static 'quotes/home.css'%}">
 {%endblock%}
+
+
+{%block body%}
+<!--displaying image-->
+<img src="{%static image_path%}" width=500 height=200, alt="Random Image was supposed to be displayed here"/><br>
+
+<!--link to other page-->
+<a href="{%url "about"%}">About</a><br>
+<a href="{%url "contact" %}"> Contact</a>
+
+{%endblock%}
+
+
+
+<!--displaying quotes-->
 {%block quote_of_the_day%}
 
 <h1>{{today_quote}}</h1>
 {%endblock%}
 
+<!--displaying datetime-->
 {%block time_of_the_day%}
 <p>{{time_right_now}}</p>
 {%endblock%}
